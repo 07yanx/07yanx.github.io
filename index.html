@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yan | Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    /* Cores do site: troque aqui e o site inteiro muda */
+    :root {
+      --fundo: #140a24;
+      --card: #1f1138;
+      --borda: #3a2166;
+      --roxo: #a855f7;
+      --roxo-claro: #d8b4fe;
+      --texto: #f3ecff;
+      --texto-suave: #b9a6d9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--fundo);
+      color: var(--texto);
+      font-family: "Sora", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+
+    main { max-width: 760px; margin: 0 auto; padding: 0 24px 80px; }
+
+    section { padding-top: 72px; }
+
+    h1 { font-size: clamp(2.6rem, 8vw, 4.4rem); font-weight: 800; line-height: 1.1; }
+    h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 20px; color: var(--roxo-claro); }
+    p  { color: var(--texto-suave); max-width: 62ch; }
+
+    /* Topo */
+    .topo { padding-top: 96px; }
+    .topo p { margin-top: 20px; font-size: 1.1rem; }
+
+    /* Bloco de código no topo: o destaque da página */
+    .codigo {
+      margin-top: 36px;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 22px 24px;
+      font-family: "Fira Code", monospace;
+      font-size: 0.92rem;
+      line-height: 1.8;
+      overflow-x: auto;
+      color: var(--texto-suave);
+    }
+    .codigo .chave  { color: var(--roxo); }
+    .codigo .texto  { color: var(--roxo-claro); }
+
+    /* Habilidades */
+    .lista { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .lista li {
+      border: 1px solid var(--borda);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 0.95rem;
+      color: var(--texto);
+    }
+    .lista li.estudando { border-style: dashed; color: var(--texto-suave); }
+
+    /* Projetos */
+    .projeto {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .projeto:hover, .projeto:focus-visible { border-color: var(--roxo); }
+    .projeto strong { display: block; color: var(--texto); margin-bottom: 4px; }
+    .projeto span { color: var(--texto-suave); font-size: 0.95rem; }
+
+    /* Contato */
+    .botao {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--roxo);
+      color: #1a0b2e;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+    }
+    .botao:hover, .botao:focus-visible { background: var(--roxo-claro); }
+
+    a:focus-visible { outline: 2px solid var(--roxo-claro); outline-offset: 3px; }
+
+    footer { text-align: center; color: var(--texto-suave); font-size: 0.85rem; padding: 32px 24px; }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- TOPO -->
+    <header class="topo">
+      <h1>Oi, eu sou o Yan.</h1>
+      <p>Estou aprendendo programação para trabalhar como desenvolvedor front-end e full stack. Este site é meu primeiro projeto.</p>
+
+      <div class="codigo">
+        <span class="chave">const</span> yan = {<br>
+        &nbsp;&nbsp;objetivo: <span class="texto">"desenvolvedor full stack"</span>,<br>
+        &nbsp;&nbsp;aprendendo: [<span class="texto">"HTML"</span>, <span class="texto">"CSS"</span>, <span class="texto">"JavaScript"</span>],<br>
+        &nbsp;&nbsp;pontoForte: <span class="texto">"olho para design"</span><br>
+        };
+      </div>
+    </header>
+
+    <!-- SOBRE -->
+    <section>
+      <h2>Sobre mim</h2>
+      <p>Tenho 18 anos, moro em Minas Gerais e estou construindo minha carreira na tecnologia do zero. Gosto de desenhar e de design, e quero usar isso para criar sites bonitos e que funcionam bem.</p>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section>
+      <h2>O que sei e o que estou aprendendo</h2>
+      <ul class="lista">
+        <li>Design</li>
+        <li>Desenho</li>
+        <li>Edição de vídeo</li>
+        <li>Lógica de programação</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li class="estudando">JavaScript</li>
+        <li class="estudando">React</li>
+        <li class="estudando">Node.js</li>
+      </ul>
+      <p style="margin-top:14px;font-size:0.9rem;">Os itens com borda tracejada são os que estou estudando agora.</p>
+    </section>
+
+    <!-- PROJETOS -->
+    <section>
+      <h2>Projetos</h2>
+      <a class="projeto" href="https://github.com/07yanx/07yanx">
+        <strong>Meu perfil no GitHub</strong>
+        <span>O README do meu perfil, feito em Markdown.</span>
+      </a>
+      <a class="projeto" href="https://github.com/07yanx">
+        <strong>Mais projetos em breve</strong>
+        <span>Vou adicionar aqui cada projeto novo que eu terminar.</span>
+      </a>
+    </section>
+
+    <!-- CONTATO -->
+    <section>
+      <h2>Contato</h2>
+      <p>Quer ver meu código ou conversar? Me chama pelo GitHub.</p>
+      <a class="botao" href="https://github.com/07yanx">Ver meu GitHub</a>
+    </section>
+
+  </main>
+
+  <footer>Feito por Yan, aprendendo um commit de cada vez.</footer>
+</body>
+</html>
