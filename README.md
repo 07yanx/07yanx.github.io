@@ -27,7 +27,7 @@ Sou o Yan, estou começando na programação com o objetivo de trabalhar como de
 | HTML | `████░░░░░░` | 40% |
 | CSS | `███░░░░░░░` | 30% |
 | Git e GitHub | `███░░░░░░░` | 30% |
-| Lógica de programação | `███░░░░░░░` | 30% |
+| Lógica de programação | `███░░░░░░░` | 90% |
 | JavaScript | `█░░░░░░░░░` | 10% |
 | React | `░░░░░░░░░░` | 0% |
 | Node.js | `░░░░░░░░░░` | 0% |
